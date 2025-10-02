@@ -1,0 +1,9 @@
+"__pycache__/
+.ipynb_checkpoints/
+*.pyc
+*.pkl
+*.csv
+*.xlsx
+.env
+.DS_Store
+venv/" | Out-File -FilePath .gitignore -Encoding utf8
